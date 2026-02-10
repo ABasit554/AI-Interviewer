@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <style>
+        /* Base Reset */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3f4f6;
+            color: #1f2937;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper {
+            width: 100%;
+            table-layout: fixed;
+            background-color: #f3f4f6;
+            padding-bottom: 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            margin-top: 40px;
+        }
+
+        /* Header */
+        .header {
+            background-color: #1e293b;
+            /* Luxurious dark slate */
+            padding: 32px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            color: #94a3b8;
+            margin: 8px 0 0;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Content */
+        .content {
+            padding: 40px;
+        }
+
+        h2 {
+            color: #111827;
+            font-size: 22px;
+            margin: 0 0 24px;
+            font-weight: 600;
+        }
+
+        p {
+            margin: 0 0 16px;
+            line-height: 1.6;
+            font-size: 16px;
+            color: #374151;
+        }
+
+        .highlight {
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        /* Info Card */
+        .info-card {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+
+        .info-card strong {
+            display: block;
+            margin-bottom: 8px;
+            color: #1e293b;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-card p {
+            margin: 0;
+            font-size: 15px;
+            color: #4b5563;
+        }
+
+        /* Button */
+        .button-wrapper {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #2563eb;
+            /* Strong, confident blue */
+            color: #ffffff !important;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+            transition: background-color 0.2s;
+        }
+
+        .button:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #f9fafb;
+            padding: 32px 40px;
+            text-align: center;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 13px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        .footer-brand {
+            font-weight: 600;
+            color: #4b5563;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="header">
+                <h1>{{ company_name }}</h1>
+                <p>Official Invitation</p>
+            </div>
+
+            <div class="content">
+                <h2>Dear {{ candidate_name }},</h2>
+                <p>We are pleased to inform you that your profile has been selected for the next stage of our
+                    recruitment process for the <span class="highlight">{{ job_title }}</span> role.</p>
+                <p>At <strong>{{ company_name }}</strong>, we value efficiency and fairness. To that end, we invite you
+                    to complete a brief AI-assisted interview, designed to evaluate your qualifications objectively.</p>
+
+                <div class="info-card">
+                    <strong>Process Overview</strong>
+                    <p>This session will take approximately 15-20 minutes. You will respond to a series of role-specific
+                        questions, guided by our intelligent assistant. Please ensure you are in a quiet environment
+                        with a stable connection.</p>
+                </div>
+
+                <div class="button-wrapper">
+                    <a href="{{ interview_url }}" class="button">Access Interview Portal</a>
+                </div>
+
+                <p
+                    style="font-size: 14px; color: #6b7280; margin-top: 32px; border-top: 1px solid #e5e7eb; padding-top: 16px;">
+                    If you have any questions or require special accommodations, simply reply to this email. Your
+                    dedicated contact, <strong>{{ admin_name }}</strong>, will assist you.
+                </p>
+            </div>
+
+            <div class="footer">
+                <p class="footer-brand">TalentAI Recruitment System</p>
+                <p style="margin-top: 8px;">Sent securely on behalf of {{ company_name }}.</p>
+                <p>&copy; 2026 TalentAI. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
