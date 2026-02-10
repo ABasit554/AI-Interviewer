@@ -1,22 +1,49 @@
-# Environment Variables
+# --- Security & Environment ---
 .env
 **/.env
+.env.*
+!.env.example
 
-# Python
+# --- Python / Backend ---
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
+pip-log.txt
+pip-delete-this-directory.txt
 backend/chroma_db/
 backend/uploads/
+# Added: SQLite databases
+*.db
+*.sqlite3
 
-# Node/Frontend
+# --- Node / Frontend ---
 node_modules/
 dist/
 build/
 .output/
+.next/
+.npm
+.eslintcache
+# Added: Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# IDEs
+# --- Media & Large Files ---
+# Ignore all webm/mp4 recordings to save repo space
+*.webm
+*.mp4
+*.mov
+
+# --- IDEs & System ---
 .vscode/
 .idea/
+*.swp
+*.swo
 .DS_Store
+Thumbs.db
