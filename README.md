@@ -3,7 +3,6 @@
 > **Hiring shouldn't feel like a transaction.**  
 > *A full-stack intelligent recruitment platform that conducts life-like video interviews and provides actionable insights.*
 
-![Candidate Interview](assets/CandidateProfile.png)
 
 ## What is this?
 
