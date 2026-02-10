@@ -3,7 +3,7 @@
 > **Hiring shouldn't feel like a transaction.**  
 > *A full-stack intelligent recruitment platform that conducts life-like video interviews and provides actionable insights.*
 
-![Candidate Interview](assets/1.png)
+![Candidate Interview](assets/CandidateProfile.png)
 
 ## What is this?
 
@@ -19,7 +19,7 @@ I wanted the interview to feel **real**, not robotic.
 *   **Meet Maya**: She introduces herself, sets the context, and guides the candidate through a structured interview.
 *   **Natural Pacing**: I tuned her voice to a 0.95 rate—deliberate, clear, and professional. She thinks before she speaks, but not too long.
 
-![Interview In Progress](assets/2.png)
+![Interview In Progress](assets/Interview.png)
 
 ---
 
@@ -31,8 +31,8 @@ While candidates chat with Maya, the system is busy working for you. The admin d
 *   **Pipeline Visibility**: Track your funnel from "Invited" to "Hired" at a glance.
 *   **Data-Driven Decisions**: See monthly recruitment velocity and drop-off rates instantly.
 
-![Admin Dashboard](assets/3.png)
-![Analytics View](assets/4.png)
+![Admin Dashboard](assets/Dashboard.png)
+![Login](assets/Login.png)
 
 ---
 
@@ -80,4 +80,4 @@ Recruitment data is sensitive, so I built guardrails from day one:
 
 ---
 
-*Built with ❤️ by [Your Name]*
+*Built with ❤️ by BASIT*
